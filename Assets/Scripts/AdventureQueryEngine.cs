@@ -84,11 +84,11 @@ namespace ChatSystemWithSentis
                 yield break;
             }
 
-            if (lastEmbedding.Length != 384)
+            if (lastEmbedding.Length != 1024)
             {
                 Debug.LogError(
                     $"Unexpected embedding size: " +
-                    $"{lastEmbedding.Length}. Expected 384."
+                    $"{lastEmbedding.Length}. Expected 1024."
                 );
 
                 onComplete?.Invoke(
@@ -210,6 +210,12 @@ namespace ChatSystemWithSentis
 
         private float CosineSimilarity(float[] a, float[] b)
         {
+            if (a == null || b == null || a.Length != b.Length)
+            {
+                Debug.LogError("Incompatible embeddings");
+                return 0f;
+            }
+
             float dot = 0f, magA = 0f, magB = 0f;
             for (int i = 0; i < a.Length; i++)
             {

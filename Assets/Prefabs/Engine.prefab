@@ -44,8 +44,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7705138406b76054aa6cefe7d1bea70e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AdventureQueryEngine
-  vocabFile: {fileID: 0}
-  embeddingModel: {fileID: 0}
   allEntries:
   - {fileID: 11400000, guid: e89e45fd607bff3449c8ea0e71c9ec96, type: 2}
   - {fileID: 11400000, guid: 94f0c678ce631e24b9f2974e1adb4e14, type: 2}
@@ -57,11 +55,12 @@ MonoBehaviour:
   - {fileID: 11400000, guid: b4ac780599b5f99408d27b087934063d, type: 2}
   - {fileID: 11400000, guid: 68c8901043344c84598eda0b92b2943e, type: 2}
   - {fileID: 11400000, guid: 3bf74f978af75b94fa9db47e6cc7fc46, type: 2}
+  - {fileID: 11400000, guid: 0235e2c16b40a194ca0741429797e2b1, type: 2}
   gameProgress:
     CurrentChapter: 1
   questionWeight: 0.8
   responseWeight: 0.2
-  minimumScore: 0.55
+  minimumScore: 0.65
   lastEmbedding:
   - -0.047623005
   - 0.024605269
